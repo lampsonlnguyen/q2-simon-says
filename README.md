@@ -2,6 +2,18 @@
 
 An original Simon-style memory game for the Q2 Pod, using **Q2 Orange, Champagne Gold, Black, and Silver**.
 
+<!-- q2-readme-screenshots -->
+## Screenshots
+
+Actual game renderer output at 375 × 320 (host capture).
+
+<p align="center">
+  <img src="docs/screenshots/ready.png" width="300" alt="Diamond Says start screen">
+  <img src="docs/screenshots/gameplay.png" width="300" alt="Diamond Says memory game">
+</p>
+
+<!-- /q2-readme-screenshots -->
+
 ## A tribute to DiamondBond
 
 **Diamond Says** was created to honor **DiamondBond** and celebrate all the awesomeness, dedication, and hard work they have put into the Q2 Pod community. Their contributions and passion for improving the Q2 Pod inspired this small game. Thank you, DiamondBond, for everything you do! The mascot thinking cat in the middle button was based on Diamond's avatar in Q2 Pod discord server.
