@@ -42,8 +42,10 @@ __asm__(".text\n.set noreorder\n.globl sc\nsc:\n"
 #define MSG_DONTWAIT 0x40
 
 #define INPUT_SOCKET "/tmp/q2-diamond-says.input.sock"
-#define SCORE_FILE "/mnt/mmc/.diamond-says/best"
-#define SCORE_TEMP "/mnt/mmc/.diamond-says/best.new"
+#define Q2_APP_ID "diamond-says"
+#include "q2_app_dir_fs.h"
+#define SCORE_FILE q2_app_path("best")
+#define SCORE_TEMP q2_app_path("best.new")
 
 enum { FRAME_MS = 17 };
 static struct app app;
@@ -202,6 +204,7 @@ static const char *popup_theme(int argc, char **argv)
 
 int q2_main(int argc, char **argv)
 {
+    q2_app_dir_init(argc, argv);
     unsigned var[40], fix[17];
     int fb = (int)sc(SYS_open, (long)"/dev/fb0", O_RDWR | O_CLOEXEC, 0, 0, 0, 0);
     if (fb < 0 || sc(SYS_ioctl, fb, FBIOGET_VSCREENINFO, (long)var, 0, 0, 0) ||
